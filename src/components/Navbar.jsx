@@ -17,8 +17,8 @@ export default function Navbar({ t, language, toggleLanguage }) {
         ))}
       </nav>
       <div className="nav-actions">
-        <button className="language-switch" onClick={toggleLanguage} aria-label="Switch language">
-          {language === 'tr' ? 'EN' : 'TR'} <span>↗</span>
+        <button type="button" className="language-switch" onClick={toggleLanguage}>
+          {language === 'en' ? 'TR' : 'EN'} <ArrowUpRight size={13} strokeWidth={2.2} style={{ display: 'inline', verticalAlign: '-2px' }} />
         </button>
         <a className="nav-contact" href="#contact">{t.nav.contact} <ArrowUpRight size={15} /></a>
         <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle menu">

@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUpRight, Github, Linkedin } from 'lucide-react'
+import { ArrowDown, ArrowUpRight, Asterisk, Github, Linkedin } from 'lucide-react'
 import { motion } from 'framer-motion'
 
 export default function Hero({ t }) {
@@ -27,7 +27,10 @@ export default function Hero({ t }) {
         <img className="portrait" src="/images/profile.jpeg" alt={t.hero.portraitAlt}
           onError={(event) => { event.currentTarget.style.display = 'none'; event.currentTarget.nextSibling.style.display = 'grid' }} />
         <div className="portrait-placeholder"><span>YOUR<br />PHOTO</span><small>public/images/profile.jpg</small></div>
-        <div className="portrait-sticker"><span>✳</span><small>BUILDING<br />WITH PURPOSE</small></div>
+        <div className="portrait-sticker">
+          <Asterisk size={30} strokeWidth={1.8} />
+          <small>BUILDING<br />WITH PURPOSE</small>
+        </div>
         <div className="portrait-index">SC — 2026</div>
       </motion.div>
       <a className="scroll-cue" href="#about"><ArrowDown size={16} /> SCROLL TO EXPLORE</a>

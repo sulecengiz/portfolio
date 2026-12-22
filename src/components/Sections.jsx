@@ -19,6 +19,7 @@ import {
   LayoutTemplate,
   BarChart3,
   Wrench,
+  Asterisk,
 } from 'lucide-react'
 import { motion } from 'framer-motion'
 import { projects } from '../data/projects'
@@ -256,7 +257,9 @@ export function Contact({ t }) {
             <Linkedin size={17} /> {t.contact.linkedin}
           </a>
         </div>
-        <span className="contact-spark">✳</span>
+        <span className="contact-spark" aria-hidden="true">
+          <Asterisk size={170} strokeWidth={1.1} />
+        </span>
       </div>
     </section>
   )
