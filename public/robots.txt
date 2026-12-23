@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sulecengiz.vercel.app/sitemap.xml
