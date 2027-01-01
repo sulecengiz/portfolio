@@ -1,0 +1,15 @@
+{
+    "redirects": [
+        {
+            "source": "/(.*)",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "sulecengiz.vercel.app"
+                }
+            ],
+            "destination": "https://www.sulecengiz.com.tr/$1",
+            "statusCode": 301
+        }
+    ]
+}
